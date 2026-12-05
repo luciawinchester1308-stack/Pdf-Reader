@@ -615,7 +615,7 @@ function updateUI(){
   $('#progressline i').style.width=(f*100)+'%';
   if(!dragging)$('#seek').value=Math.round(f*1000);
   /* "ratio" mode: time read divided by time left (wpm cancels out, so it is words read / words left) */
-  const ratioTxt=f>=0.9995?'∞':(f/(1-f)).toLocaleString(undefined,{maximumFractionDigits:3});
+  const ratioTxt=f>=0.9995?'∞':(f/(1-f)).toLocaleString(undefined,{maximumFractionDigits:2});
   const showPage=S.top==='page',showRatio=S.top==='ratio';
   $('#pct').textContent=showRatio?ratioTxt:showPage?pgTxt:pctTxt;
   $('#pageinfo').textContent=showRatio?pgTxt:showPage?pctTxt:pgTxt;
