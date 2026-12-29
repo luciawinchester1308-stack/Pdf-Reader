@@ -1,6 +1,6 @@
 /* Reflow Reader service worker: offline shell + share target.
    Bump VERSION when you change index.html so installed copies refresh. */
-const VERSION = 'v14';
+const VERSION = 'v15';
 const SHELL = 'reader-shell-' + VERSION;
 const FONTS = 'reader-fonts'; // downloaded Google Fonts; never purged on updates
 const LIB = 'reader-lib'; // user's saved PDFs; never purged on updates
